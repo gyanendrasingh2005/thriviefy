@@ -9,7 +9,7 @@ const Doctor=require('../models/doctor')
 const User=require('../models/user')
 
 const data = require('./data'); 
-const uri = "mongodb+srv://gyanendra2005gs_db_user:NtgpPKHBx3qM0nl8@cluster0.7zulhub.mongodb.net/?appName=Cluster0";
+// const uri = "mongodb+srv://gyanendra2005gs_db_user:NtgpPKHBx3qM0nl8@cluster0.7zulhub.mongodb.net/?appName=Cluster0";
 
 async function init() {
   try {
