@@ -1,0 +1,53 @@
+
+  <nav class="navbar navbar-expand-lg bg-body-tertiary">
+    <div class="container-fluid">
+      <div class="nav__logo">🏥Thrivefy</div>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="/">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="/findhospitals">Find a Hospital</a>
+          </li>
+          <!-- <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="#">Find a Doctor</a>
+          </li> -->
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="/medicines">Medicines</a>
+          </li>
+         
+        </ul>
+        <%if(currentUser){%>
+          <div class="user"><img class="userimg" src="<%=currentUser.image_url%>" alt="userimage"><%=currentUser.name%></div>&nbsp;
+          <form action="/logout" method="GET"><button class="btn1">logout</button></form>
+        <%}else{%>
+        
+          <button class="login btn1 btn btn-outline-success" onclick=showloginform()>Login</button>
+          <%}%>
+      </div>
+    </div>
+  </nav>
+
+
+  <div class="loginform">
+    <form action="http://localhost:8080/users" method="POST">
+        <h2>LOGIN</h2>
+        <img class="formlogo" src="assets/logo.png" alt="img">
+        <input type="text" placeholder="Email" name="username" id="email">
+        <input type="password" placeholder="Password" name="password" id="password"><br>
+        <button class="btn" type="submit">Login</button>
+    </form>
+    <div class="signup-link">
+      Don't have an account? &nbsp;<a href="signup">Sign up</a>
+    </div>
+    <div class="hosoital-login">
+      Click here for &nbsp;<a href="hospitals">Hospital login</a>
+    </div>
+</div>
+   <div class="close">
+
+  </div>
